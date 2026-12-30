@@ -314,3 +314,17 @@ h1 .grad,h2 .grad,h3 .grad,
 }
 /* Keep the Nicom Intelligence chat button typography valid and consistent */
 .nicom-intelligence-link{font-family:inherit;font-size:.94rem;font-weight:800;line-height:1.2}
+
+
+/* Site-wide neon-blue treatment for section and card subheadings */
+.kicker,
+.tagline,
+.product-index,
+.plan-label,
+.role,
+.industry-product,
+.nicom-intelligence-label,
+.price-table th {
+  color:#00d1ff!important;
+  text-shadow:0 0 12px rgba(0,209,255,.28);
+}
