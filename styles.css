@@ -328,3 +328,11 @@ h1 .grad,h2 .grad,h3 .grad,
   color:#00d1ff!important;
   text-shadow:0 0 12px rgba(0,209,255,.28);
 }
+
+
+/* Explicit neon-blue styling for the Our Focused Product Range label */
+.product-range-kicker{
+  color:#00d1ff!important;
+  -webkit-text-fill-color:#00d1ff!important;
+  text-shadow:0 0 12px rgba(0,209,255,.32)!important;
+}
