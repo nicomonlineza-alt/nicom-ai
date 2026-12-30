@@ -336,3 +336,19 @@ h1 .grad,h2 .grad,h3 .grad,
   -webkit-text-fill-color:#00d1ff!important;
   text-shadow:0 0 12px rgba(0,209,255,.32)!important;
 }
+
+
+/* Replace neon-blue subheadings with neon-orange across the site */
+.kicker,
+.tagline,
+.product-index,
+.plan-label,
+.role,
+.industry-product,
+.nicom-intelligence-label,
+.price-table th,
+.product-range-kicker {
+  color:#ff6a00!important;
+  -webkit-text-fill-color:#ff6a00!important;
+  text-shadow:0 0 12px rgba(255,106,0,.32)!important;
+}
