@@ -299,3 +299,18 @@ a:focus-visible,button:focus-visible{outline:2px solid #bce8cc;outline-offset:4p
 .nicom-intelligence-link:hover{transform:translateY(-2px);background:rgba(57,255,107,.2);box-shadow:0 0 30px rgba(57,255,107,.22)}
 .nicom-intelligence-link span{font-size:1.15rem}
 @media(max-width:700px){.nicom-intelligence-box{align-items:flex-start;flex-direction:column;gap:20px}.nicom-intelligence-link{width:100%}}
+
+
+/* Site-wide neon-green heading treatment */
+h1,h2,h3,
+h1 .grad,h2 .grad,h3 .grad,
+.slide-copy h3{
+ color:#39ff6b!important;
+ background:none!important;
+ -webkit-background-clip:border-box!important;
+ background-clip:border-box!important;
+ -webkit-text-fill-color:#39ff6b!important;
+ text-shadow:0 0 16px rgba(57,255,107,.16)!important;
+}
+/* Keep the Nicom Intelligence chat button typography valid and consistent */
+.nicom-intelligence-link{font-family:inherit;font-size:.94rem;font-weight:800;line-height:1.2}
