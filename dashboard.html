@@ -8,9 +8,9 @@
 :root{--purple:#bf5fff;--cyan:#00d1ff;--panel:rgba(12,25,36,.88);--muted:#9fb2bb}
 .dash-hero{padding:46px 0 26px}.dash-hero p{color:#b8c5ca;max-width:720px}
 .dash-wrap{padding-bottom:76px}.section-label{color:var(--purple);font-size:.76rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
-.team-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px;margin:22px 0 34px}
-.employee-card{position:relative;min-height:245px;padding:23px;border:1px solid #ffffff20;border-radius:20px;background:linear-gradient(145deg,rgba(19,39,52,.94),rgba(7,17,26,.94));box-shadow:0 16px 38px #0003;cursor:pointer;transition:transform .2s,border-color .2s}
-.employee-card:hover{transform:translateY(-4px);border-color:#bf5fff88}.employee-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:22px 0 34px;border:1px solid rgba(191,95,255,.72);border-radius:20px;overflow:hidden;box-shadow:0 0 18px rgba(191,95,255,.16),inset 0 0 18px rgba(191,95,255,.05)}
+.employee-card{position:relative;min-height:245px;padding:30px;border:0;border-radius:0;background:linear-gradient(145deg,rgba(19,39,52,.94),rgba(7,17,26,.94));box-shadow:none;cursor:pointer;transition:background .2s}.employee-card:nth-child(odd){border-right:1px solid var(--purple);box-shadow:inset -1px 0 10px rgba(191,95,255,.12)}.employee-card:nth-child(-n+2){border-bottom:1px solid var(--purple);box-shadow:inset 0 -1px 10px rgba(191,95,255,.12)}
+.employee-card:hover{background:linear-gradient(145deg,rgba(40,28,57,.96),rgba(12,18,31,.96))}.employee-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .employee-icon{width:48px;height:48px;display:grid;place-items:center;border:1px solid #bf5fff55;border-radius:15px;background:#bf5fff14;color:#d9a5ff;font-size:1.25rem;font-weight:800}
 .status-pill{padding:6px 9px;border:1px solid #ffffff20;border-radius:99px;color:#aebdc4;font-size:.68rem;white-space:nowrap}
 .employee-card h2{margin:20px 0 4px;font-size:1.35rem}.employee-role{color:var(--purple);font-size:.78rem;font-weight:800;letter-spacing:.04em}.employee-card p{min-height:48px;margin:12px 0;color:#aebdc4;font-size:.85rem;line-height:1.5}.card-link{color:#d9a5ff;font-size:.8rem;font-weight:800}
