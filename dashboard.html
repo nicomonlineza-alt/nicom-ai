@@ -28,6 +28,31 @@
 .lead-placeholder{margin-top:14px;padding:22px;border:1px dashed #ffffff30;border-radius:13px;color:#879ca6;text-align:center;font-size:.85rem}
 @media(max-width:900px){.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.team-grid,.workspace-status{grid-template-columns:1fr}.employee-card:nth-child(odd){border-right:0}.employee-card:not(:last-child){border-bottom:1px solid var(--purple)}.status-box+.status-box{border-left:0;border-top:1px solid var(--purple)}.workspace-head{flex-direction:column}.employee-card{min-height:210px}.workspace-panel.active{padding:20px 16px}}
+
+/* Cathy's sales workspace */
+.cathy-dashboard{max-width:1440px;margin:0 auto}
+.action-frame{margin:24px 0;padding:24px;border:1px solid #39ff78;border-radius:17px;background:linear-gradient(145deg,#292d31,#1d2024);color:#fff;box-shadow:0 0 9px rgba(57,255,120,.55),0 0 25px rgba(57,255,120,.2),inset 0 0 18px rgba(57,255,120,.045)}
+.action-frame h2{margin:0 0 8px;color:#fff}.action-frame>p{color:#d0d5d8;margin:0 0 18px;font-size:.9rem}
+.action-frame .section-label{color:#65ff96}
+.parameter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.parameter-field label{display:block;margin:0 0 7px;color:#fff;font-size:.8rem;font-weight:750}
+.parameter-field input,.parameter-field select,.parameter-field textarea{width:100%;padding:12px 13px;border:1px solid #ffffff35;border-radius:9px;background:#15181b;color:#fff;font:inherit;font-size:.88rem}
+.parameter-field input::placeholder,.parameter-field textarea::placeholder{color:#92999e}
+.parameter-field input:focus,.parameter-field select:focus,.parameter-field textarea:focus{outline:2px solid #39ff7880;border-color:#39ff78}
+.parameter-field.full{grid-column:1/-1}
+.action-frame .primary-action{background:#39ff78;color:#092313;box-shadow:0 0 12px #39ff7855}
+.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:25px;border:1px solid rgba(191,95,255,.72);border-radius:15px;overflow:hidden}
+.feature-card{padding:20px;background:rgba(15,27,37,.82);min-height:155px}
+.feature-card:nth-child(odd){border-right:1px solid var(--purple)}
+.feature-card:nth-child(-n+8){border-bottom:1px solid var(--purple)}
+.feature-card h3{margin:0 0 8px;color:var(--purple)!important;font-size:1rem}
+.feature-card p{margin:0;color:#b5c2c9;font-size:.83rem;line-height:1.5}
+.feature-card .feature-state{display:inline-block;margin-top:13px;color:#91a2aa;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.feature-card .feature-data{margin-top:12px;padding:11px;border:1px dashed #ffffff25;border-radius:9px;color:#9eabb2;font-size:.78rem}
+.pipeline-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}
+.pipeline-step{padding:14px;border:1px solid rgba(191,95,255,.6);border-radius:10px;background:#bf5fff0a}
+.pipeline-step strong{display:block;color:#fff;font-size:1.1rem}.pipeline-step span{color:#aebdc4;font-size:.72rem}
+@media(max-width:700px){.parameter-grid,.feature-grid{grid-template-columns:1fr}.parameter-field.full{grid-column:auto}.feature-card:nth-child(odd){border-right:0}.feature-card:not(:last-child){border-bottom:1px solid var(--purple)}.pipeline-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style></head>
 <body>
 <header class="nav"><div class="wrap navin"><nav class="nav-left" aria-label="Primary"><a href="/info.html">Info</a></nav><a class="brand" href="/index.html" aria-label="Nicom-AI home"><img src="/nicom-logo.svg" alt=""><span>nicom<em>-ai</em></span></a><button class="mobile" aria-label="Toggle menu" aria-expanded="false">☰</button><nav id="nav" aria-label="Main navigation"><a href="/products-services.html">Solutions</a><a href="/industries.html">Industries</a><a href="/demonstrations.html">Demos</a><a href="/dashboard.html" aria-current="page">Dashboard</a><a href="/pricing.html">Pricing</a><a href="/support.html">Support</a><a href="/contact.html">Contact</a><a class="btn primary" href="/contact.html">Free AI assessment ↗</a></nav></div></header>
@@ -38,19 +63,46 @@
 <div class="section-label">Your four digital employees · live status</div>
 <div class="team-grid">
 <article class="employee-card" data-employee="john" tabindex="0" role="button" aria-label="Open John workspace"><div class="employee-top"><div class="employee-icon">J</div><span class="status-pill"><i class="status-dot"></i>Setup pending</span></div><h2>John</h2><div class="employee-role">CEO · OPERATIONS</div><p>Coordinates the AI team, priorities, workflows and overall business operations.</p><button class="enter-btn" type="button">Enter →</button></article>
-<article class="employee-card" data-employee="jenny" tabindex="0" role="button" aria-label="Open Jenny workspace"><div class="employee-top"><div class="employee-icon">J</div><span class="status-pill"><i class="status-dot"></i>Setup pending</span></div><h2>Jenny</h2><div class="employee-role">CFO · FINANCE & ADMIN</div><p>Supports financial administration, reporting, documents and business records.</p><span class="card-link">Open workspace →</span></article>
-<article class="employee-card" data-employee="cathy" tabindex="0" role="button" aria-label="Open Cathy workspace"><div class="employee-top"><div class="employee-icon">C</div><span class="status-pill"><i class="status-dot"></i>In development</span></div><h2>Cathy</h2><div class="employee-role">CMO · SALES & MARKETING</div><p>Finds prospective customers, organises leads and supports the sales pipeline.</p><span class="card-link">Open workspace →</span></article>
-<article class="employee-card" data-employee="saun" tabindex="0" role="button" aria-label="Open Saun workspace"><div class="employee-top"><div class="employee-icon">S</div><span class="status-pill"><i class="status-dot"></i>Setup pending</span></div><h2>Saun</h2><div class="employee-role">CTO · TECHNICAL SUPPORT</div><p>Oversees technical systems, troubleshooting, integrations and support operations.</p><span class="card-link">Open workspace →</span></article>
+<article class="employee-card" data-employee="jenny" tabindex="0" role="button" aria-label="Open Jenny workspace"><div class="employee-top"><div class="employee-icon">J</div><span class="status-pill"><i class="status-dot"></i>Setup pending</span></div><h2>Jenny</h2><div class="employee-role">CFO · FINANCE & ADMIN</div><p>Supports financial administration, reporting, documents and business records.</p><button class="enter-btn" type="button">Enter →</button></article>
+<article class="employee-card" data-employee="cathy" tabindex="0" role="button" aria-label="Open Cathy workspace"><div class="employee-top"><div class="employee-icon">C</div><span class="status-pill"><i class="status-dot"></i>In development</span></div><h2>Cathy</h2><div class="employee-role">CMO · SALES & MARKETING</div><p>Finds prospective customers, organises leads and supports the sales pipeline.</p><button class="enter-btn" type="button">Enter →</button></article>
+<article class="employee-card" data-employee="saun" tabindex="0" role="button" aria-label="Open Saun workspace"><div class="employee-top"><div class="employee-icon">S</div><span class="status-pill"><i class="status-dot"></i>Setup pending</span></div><h2>Saun</h2><div class="employee-role">CTO · TECHNICAL SUPPORT</div><p>Oversees technical systems, troubleshooting, integrations and support operations.</p><button class="enter-btn" type="button">Enter →</button></article>
 </div>
 <article class="overview-panel"><span class="section-label">Team overview</span><h2>Build one employee at a time.</h2><p>Cathy is the first employee being developed. The other workspaces will be activated as their systems are built and connected.</p></article>
 </div>
 <section id="workspace" class="workspace-panel" aria-live="polite">
 <div class="workspace-head"><div><span class="section-label" id="workspace-role">EMPLOYEE WORKSPACE</span><h1 id="workspace-name">Cathy</h1><p id="workspace-description"></p></div><button class="back-btn" id="back-button">← All employees</button></div>
 <div class="workspace-status"><div class="status-box"><small>Current status</small><strong id="employee-status">In development</strong><p id="employee-status-detail">Building the sales workflow and lead review process.</p></div><div class="status-box"><small>Progress summary</small><strong id="employee-progress">Stage 1 · Workspace setup</strong><p id="employee-next">Next: connect and test lead discovery, then approve leads for CRM.</p></div></div>
-<div id="cathy-controls">
-<div class="control-section"><h3>01 · Give Cathy a task</h3><p>Describe the businesses or decision-makers Cathy should research. Include location, industry, company size and any other requirements.</p><textarea id="cathy-prompt" class="prompt-area" placeholder="Example: Find 30 independent hotels in Cape Town that may need AI customer support. Identify the business name, website, location and public contact details."></textarea><div class="action-row"><button class="primary-action" id="save-instructions">Save instructions</button><span id="save-message" class="channel-note" role="status"></span></div></div>
-<div class="control-section"><h3>02 · Lead review</h3><p>Leads gathered by Cathy will appear here for your review. You will be able to select the suitable businesses before they are sent to the CRM.</p><div class="lead-placeholder">Lead discovery and CRM actions will appear here once the search and Apollo connection are wired into this workspace.</div></div>
-<div class="notice">Cathy is the first employee being built. This page is the new dashboard foundation; saving instructions currently keeps them in this browser only. It does not yet launch a live search or send data to Apollo.</div>
+<div id="cathy-controls" class="cathy-dashboard">
+<div class="action-frame">
+<div class="section-label">Cathy · Sales parameters</div>
+<h2>Set your lead-generation target</h2>
+<p>Define exactly who Cathy should find. These settings form the brief for her sales research.</p>
+<div class="parameter-grid">
+<div class="parameter-field"><label for="lead-type">Lead type / target</label><select id="lead-type"><option value="New sales leads">New sales leads</option><option value="Potential AI automation clients">Potential AI automation clients</option><option value="Website and web app prospects">Website and web app prospects</option><option value="Customer support automation prospects">Customer support automation prospects</option><option value="Marketing and sales automation prospects">Marketing and sales automation prospects</option></select></div>
+<div class="parameter-field"><label for="lead-count">Number of leads to find</label><input id="lead-count" type="number" min="1" max="500" value="25" placeholder="e.g. 25"></div>
+<div class="parameter-field"><label for="company-industry">Company industry</label><input id="company-industry" placeholder="e.g. Hospitality, property, retail"></div>
+<div class="parameter-field"><label for="lead-area">Area / location</label><input id="lead-area" placeholder="e.g. Cape Town, Western Cape"></div>
+<div class="parameter-field"><label for="employee-position">Decision-maker / employee position</label><input id="employee-position" placeholder="e.g. Owner, CEO, Operations Manager"></div>
+<div class="parameter-field"><label for="company-size">Company size (employees)</label><select id="company-size"><option value="Any size">Any size</option><option value="1–10">1–10</option><option value="11–50">11–50</option><option value="51–200">51–200</option><option value="201–500">201–500</option><option value="500+">500+</option></select></div>
+<div class="parameter-field full"><label for="cathy-prompt">Additional instructions / ideal customer profile</label><textarea id="cathy-prompt" class="prompt-area" placeholder="Describe the type of business, its likely challenges, services it may need, exclusions and any other research requirements."></textarea></div>
+</div>
+<div class="action-row"><button class="primary-action" id="save-instructions">Save sales parameters</button><span id="save-message" role="status" style="color:#fff;font-size:.82rem"></span></div>
+</div>
+<div class="section-label">Sales operations · 10 capabilities</div>
+<div class="feature-grid">
+<article class="feature-card"><h3>01 · Live activity status</h3><p>See whether Cathy is idle, researching, qualifying leads or waiting for your approval. Activity summary and last update appear here.</p><span class="feature-state">Workspace status</span><div class="feature-data">Agent activity feed will connect here.</div></article>
+<article class="feature-card"><h3>02 · Research instructions</h3><p>Your target parameters and additional instructions are the research brief Cathy will use for each campaign.</p><span class="feature-state">Parameters above</span></article>
+<article class="feature-card"><h3>03 · Lead discovery</h3><p>Find matching businesses and public business contact information from the selected industry and location.</p><span class="feature-state">Search integration pending</span></article>
+<article class="feature-card"><h3>04 · Lead qualification</h3><p>Score prospects by fit, business profile, likely needs and relevance to Nicom-AI solutions.</p><span class="feature-state">Qualification engine pending</span></article>
+<article class="feature-card"><h3>05 · Lead review & approval</h3><p>Inspect each prospect, select suitable leads and reject poor matches before any CRM transfer.</p><span class="feature-state">Approval queue</span><div class="feature-data">No leads loaded yet.</div></article>
+<article class="feature-card"><h3>06 · Apollo CRM</h3><p>Send only approved prospects to Apollo and organise them into the appropriate lists or sequences.</p><span class="feature-state">Apollo action not yet connected</span></article>
+<article class="feature-card"><h3>07 · AI sales intelligence</h3><p>Generate a short opportunity brief explaining why each prospect may benefit from automation or AI services.</p><span class="feature-state">Analysis engine pending</span></article>
+<article class="feature-card"><h3>08 · Outreach preparation</h3><p>Draft personalised introductory emails and sales messages for your review before sending.</p><span class="feature-state">Drafting workflow pending</span></article>
+<article class="feature-card"><h3>09 · Follow-up manager</h3><p>Track contact status, responses, next follow-up dates and outstanding sales actions.</p><span class="feature-state">Follow-up workflow pending</span></article>
+<article class="feature-card"><h3>10 · Sales performance</h3><p>Monitor leads found, qualified prospects, approvals, outreach, conversions and potential pipeline value.</p><span class="feature-state">Analytics pending</span></article>
+</div>
+<div class="pipeline-strip"><div class="pipeline-step"><strong id="metric-found">0</strong><span>Leads discovered</span></div><div class="pipeline-step"><strong id="metric-qualified">0</strong><span>Qualified</span></div><div class="pipeline-step"><strong id="metric-approved">0</strong><span>Approved</span></div><div class="pipeline-step"><strong id="metric-contacted">0</strong><span>Contacted</span></div></div>
+<div class="notice">The sales workspace and parameter form are in place. Saving stores the brief in this browser only. Live discovery, qualification, Apollo transfer, outreach and analytics still need their backend integrations; no live leads are being generated yet.</div>
 </div>
 <div id="other-employee-note" class="notice" hidden>This employee's workspace has been created as a starting point. We will configure its controls when we move on to that role.</div>
 </section>
@@ -72,7 +124,9 @@ document.querySelectorAll(".employee-card").forEach(card=>{const enter=card.quer
 function refreshEmployeeStatus(){const stamp=new Date().toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"});document.querySelectorAll(".employee-card").forEach(card=>{let label=card.querySelector(".status-updated");if(!label){label=document.createElement("small");label.className="status-updated";card.appendChild(label);}label.textContent="Status checked "+stamp;});}
 refreshEmployeeStatus();setInterval(refreshEmployeeStatus,30000);
 document.getElementById("back-button").addEventListener("click",()=>{workspace.classList.remove("active");team.classList.remove("hidden");window.scrollTo({top:0,behavior:"smooth"});});
-document.getElementById("save-instructions").addEventListener("click",()=>{const value=document.getElementById("cathy-prompt").value.trim();const message=document.getElementById("save-message");if(!value){message.textContent="Enter instructions first.";return;}try{localStorage.setItem("nicom-cathy-instructions",value);message.textContent="Instructions saved in this browser."; }catch(e){message.textContent="Could not save in this browser."; }});
-document.getElementById("cathy-prompt").value=localStorage.getItem("nicom-cathy-instructions")||"";
+const cathyFields=["lead-type","lead-count","company-industry","lead-area","employee-position","company-size","cathy-prompt"];
+function loadCathyParameters(){try{const saved=JSON.parse(localStorage.getItem("nicom-cathy-parameters")||"{}");cathyFields.forEach(id=>{if(saved[id]!==undefined)document.getElementById(id).value=saved[id];});}catch(e){}}
+document.getElementById("save-instructions").addEventListener("click",()=>{const message=document.getElementById("save-message");const values={};cathyFields.forEach(id=>values[id]=document.getElementById(id).value.trim());if(!values["company-industry"]&&!values["lead-area"]&&!values["employee-position"]&&!values["cathy-prompt"]){message.textContent="Add at least one target detail before saving.";return;}try{localStorage.setItem("nicom-cathy-parameters",JSON.stringify(values));localStorage.setItem("nicom-cathy-instructions",values["cathy-prompt"]);message.textContent="Sales parameters saved in this browser."; }catch(e){message.textContent="Could not save parameters in this browser."; }});
+loadCathyParameters();
 </script>
 </body></html>
