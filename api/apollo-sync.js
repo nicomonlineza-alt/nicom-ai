@@ -27,10 +27,8 @@ export default async function handler(req, res) {
     const domain = safe(lead.domain, 160).toLowerCase();
     const account = { name: company };
     if (domain) account.domain = domain;
-    if (lead.website) account.website_url = safe(lead.website, 300);
     if (lead.phone) account.phone = safe(lead.phone, 50);
     if (lead.address) account.raw_address = safe(lead.address, 220);
-    if (lead.category) account.industry = safe(lead.category, 100);
     accounts.push(account);
 
     const people = Array.isArray(lead.decisionMakers) ? lead.decisionMakers : [];
