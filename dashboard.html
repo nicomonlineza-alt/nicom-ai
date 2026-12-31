@@ -1,23 +1,257 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Nicom-AI service dashboard for social listening and business mentions."><title>Dashboard | Nicom-AI</title><link rel="stylesheet" href="/styles.css">
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Nicom-AI employee command centre. Manage Cathy, the AI sales employee, and send qualified leads to Apollo CRM.">
+<title>AI Employee Dashboard | Nicom-AI</title>
+<link rel="stylesheet" href="/styles.css">
 <style>
-.dash-hero{padding:48px 0 22px}.dash-hero p{color:#b8c5ca;max-width:760px}.dash-grid{display:grid;gap:22px;padding-bottom:70px}.dash-window{padding:clamp(20px,3vw,30px);border:1px solid rgba(0,209,255,.24);border-radius:22px;background:linear-gradient(145deg,rgba(16,31,42,.9),rgba(8,18,27,.82));box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 18px 48px rgba(0,0,0,.25);backdrop-filter:blur(22px)}.dash-window h2{margin:0 0 6px;font-size:1.65rem}.dash-intro{margin:0 0 20px;color:#aabac2}.dash-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.dash-status{font-size:.78rem;color:#9fb2bb}.dash-status:before{content:"";display:inline-block;width:8px;height:8px;margin-right:8px;border-radius:50%;background:#ff9b45;box-shadow:0 0 10px #ff9b4570}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0 24px}.metric{padding:15px;border:1px solid #ffffff1a;border-radius:15px;background:#ffffff09}.metric small,.metric em{display:block;color:#9fb2bb;font-size:.74rem}.metric strong{display:block;margin:7px 0;font-size:clamp(1.4rem,3vw,2rem);color:#eef8fc}.metric em{font-style:normal;font-size:.68rem}.search-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:end}.search-field label{display:block;margin-bottom:8px;color:#c4d3da;font-size:.82rem;font-weight:700}.search-field input{width:100%;min-height:48px;padding:12px 15px;border:1px solid #ffffff2b;border-radius:12px;background:#020a11b0;color:#fff;font:inherit}.search-field input:focus{outline:2px solid #00d1ff70;border-color:#00d1ff}.go{min-height:48px;padding:0 25px;border:1px solid #00d1ff90;border-radius:12px;background:linear-gradient(120deg,#00d1ff,#73e3ef);color:#03141b;font:inherit;font-weight:850;cursor:pointer}.go:disabled{opacity:.6;cursor:wait}.channel-note,.footnote{color:#8299a3;font-size:.74rem;line-height:1.5}.results-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:24px 0 10px}.results-head h3{margin:0;color:#00d1ff!important;font-size:1rem}.results-count{color:#9fb2bb;font-size:.75rem}.results-box{min-height:120px;max-height:460px;overflow:auto;padding:12px;border:1px solid #ffffff18;border-radius:14px;background:#0003}.empty{min-height:95px;display:grid;place-items:center;text-align:center;padding:18px;color:#8299a3;font-size:.85rem}.result{padding:13px 10px;border-bottom:1px solid #ffffff14}.result:last-child{border:0}.result a{color:#d9f5ff;font-weight:750;text-decoration:none}.result a:hover{color:#00d1ff}.result p{margin:7px 0;color:#aabac2;font-size:.84rem;line-height:1.5}.result small{color:#78919c}.error{color:#ffb58a}@media(max-width:680px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.search-row{grid-template-columns:1fr}.go{width:100%}.dash-top{align-items:flex-start;flex-direction:column}}
-</style></head><body>
-<header class="nav"><div class="wrap navin"><nav class="nav-left" aria-label="Primary"><a href="/info.html">Info</a></nav><a class="brand" href="/index.html" aria-label="Nicom-AI home"><img src="/nicom-logo.svg" alt=""><span>nicom<em>-ai</em></span></a><button class="mobile" aria-label="Toggle menu" aria-expanded="false">☰</button><nav id="nav" aria-label="Main navigation"><a href="/products-services.html">Solutions</a><a href="/industries.html">Industries</a><a href="/demonstrations.html">Demos</a><a href="/dashboard.html" aria-current="page">Dashboard</a><a href="/pricing.html">Pricing</a><a href="/support.html">Support</a><a href="/contact.html">Contact</a><a class="btn primary" href="/contact.html">Free AI assessment ↗</a></nav></div></header>
-<main><section class="dash-hero"><div class="wrap"><span class="kicker">Nicom-AI · Operations centre</span><h1>Service <span class="grad">Dashboard.</span></h1><p>Monitor your digital presence, search social channels for selected keywords and discover where your business is being mentioned online.</p></div></section>
-<section class="wrap dash-grid">
-<article class="dash-window"><div class="dash-top"><div><h2>Social Media</h2><p class="dash-intro">Search public, indexed content across social platforms using only the keyword or keywords entered below.</p></div><span class="dash-status" id="social-status">Awaiting search</span></div>
-<div class="metrics"><div class="metric"><small>Results found</small><strong id="social-results">—</strong><em>Latest keyword search</em></div><div class="metric"><small>Channels represented</small><strong id="social-channels">—</strong><em>Distinct platforms</em></div><div class="metric"><small>Searches this session</small><strong id="social-searches">0</strong><em>Since page opened</em></div><div class="metric"><small>Last search</small><strong id="social-last">—</strong><em>Local time</em></div></div>
-<div class="search-row"><div class="search-field"><label for="social-query">Keywords to search on social media</label><input id="social-query" type="search" maxlength="180" placeholder="e.g. Nicom-AI, AI automation, Cape Town"></div><button class="go" id="social-go">Go ↗</button></div><p class="channel-note">Channels: Facebook · Instagram · LinkedIn · X · TikTok · YouTube · Reddit. This panel is restricted to these social domains.</p>
-<div class="results-head"><h3>Social search results</h3><span class="results-count" id="social-count">No search performed</span></div><div class="results-box" id="social-box" aria-live="polite"><div class="empty">Enter keywords above and press Go to search social channels.</div></div><p class="footnote">Results depend on publicly indexed content and may exclude private posts, comments or content not indexed by search engines. These are search metrics, not follower or account analytics.</p></article>
-<article class="dash-window"><div class="dash-top"><div><h2>Business Mentions</h2><p class="dash-intro">Search the wider internet for references to a business, brand or organisation.</p></div><span class="dash-status" id="mentions-status">Awaiting search</span></div>
-<div class="search-row"><div class="search-field"><label for="mentions-query">Business name or phrase</label><input id="mentions-query" type="search" maxlength="180" placeholder="e.g. Nicom-AI or SunSpa South Africa"></div><button class="go" id="mentions-go">Go ↗</button></div>
-<div class="results-head"><h3>Mentions results</h3><span class="results-count" id="mentions-count">No search performed</span></div><div class="results-box" id="mentions-box" aria-live="polite"><div class="empty">Enter a business name above and press Go to search the internet.</div></div><p class="footnote">Results are drawn from publicly indexed web pages. Review each source before acting on a result.</p></article>
-</section></main><footer class="footer"><div class="wrap footin"><a class="brand" href="/index.html"><img src="/nicom-logo.svg" alt=""><span>nicom<em>-ai</em></span></a><span>Your business. Your AI team. Your next level.</span><span>© <span data-year></span> Nicom-AI · Cape Town, South Africa</span></div></footer>
-<script src="/script.js"></script><script>
-const byId=id=>document.getElementById(id);let socialSearches=0;
-function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function showResults(boxId,countId,data){const box=byId(boxId),items=data.results||[];byId(countId).textContent=items.length+" results";if(!items.length){box.innerHTML='<div class="empty">No public indexed results found. Try another phrase.</div>';return;}box.innerHTML=items.map(x=>'<article class="result"><a href="'+esc(x.link)+'" target="_blank" rel="noopener noreferrer">'+esc(x.title||x.link)+'</a><p>'+esc(x.snippet||"No preview available.")+'</p><small>'+esc(x.source||"Web result")+(x.date?" · "+esc(x.date):"")+'</small></article>').join("");}
-async function search(type){const social=type==="social",input=byId(social?"social-query":"mentions-query"),button=byId(social?"social-go":"mentions-go"),box=byId(social?"social-box":"mentions-box"),status=byId(social?"social-status":"mentions-status"),query=input.value.trim();if(!query){input.focus();status.textContent="Enter a search term";return;}button.disabled=true;button.textContent="Searching…";status.textContent="Searching";box.innerHTML='<div class="empty">Searching public indexed pages…</div>';try{const r=await fetch("/api/social-search",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({type,query})});const data=await r.json();if(!r.ok)throw new Error(data.error||"Search could not be completed.");showResults(social?"social-box":"mentions-box",social?"social-count":"mentions-count",data);status.textContent="Search complete";if(social){socialSearches++;byId("social-results").textContent=data.results.length;byId("social-channels").textContent=data.channelsFound;byId("social-searches").textContent=socialSearches;byId("social-last").textContent=new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});}}catch(e){box.innerHTML='<div class="empty error">'+esc(e.message)+'</div>';status.textContent="Setup required";byId(social?"social-count":"mentions-count").textContent="Search unavailable";}finally{button.disabled=false;button.textContent="Go ↗";}}
-byId("social-go").addEventListener("click",()=>search("social"));byId("mentions-go").addEventListener("click",()=>search("mentions"));["social-query","mentions-query"].forEach((id,i)=>byId(id).addEventListener("keydown",e=>{if(e.key==="Enter")search(i?"mentions":"social");}));
-</script></body></html>
+:root{--dash-blue:#00d1ff;--dash-green:#39ff6b}
+.dash-page{padding:46px 0 76px}.dash-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:28px}.dash-heading p{max-width:650px;color:#b8c7ce;margin:0}.dash-label{color:var(--dash-blue);font-size:.75rem;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+.employee-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.employee-card{position:relative;display:flex;flex-direction:column;min-height:220px;padding:22px;text-align:left;color:#f4f8fa;border:1px solid #ffffff24;border-radius:20px;background:linear-gradient(145deg,#ffffff19,#ffffff08);backdrop-filter:blur(18px);box-shadow:0 16px 42px #0003;transition:.2s}
+.employee-card.active{border-color:#00d1ff85;cursor:pointer}.employee-card.active:hover{transform:translateY(-4px);box-shadow:0 20px 50px #00d1ff17}
+.employee-card:disabled{opacity:.68;cursor:not-allowed}.employee-top{display:flex;justify-content:space-between;align-items:center}.employee-avatar{width:52px;height:52px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(140deg,#00d1ff2b,#39ff6b22);border:1px solid #00d1ff50;color:#eaffff;font-size:1.1rem;font-weight:850}.employee-state{font-size:.68rem;color:#9cb0ba;letter-spacing:.06em;text-transform:uppercase}.employee-state.ready{color:#8fffb0}.employee-card h2{font-size:1.55rem;margin:18px 0 4px;letter-spacing:-.035em}.employee-role{color:#aebfc7;font-size:.85rem}.employee-foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:20px;color:#00d1ff;font-size:.78rem;font-weight:800}
+.employee-foot .soon{color:#8b9ba3;font-weight:600}
+.dash-note{margin-top:20px;padding:14px 17px;border-left:2px solid var(--dash-blue);background:#00d1ff0a;color:#a9bac2;font-size:.82rem}
+.cathy-overlay{position:fixed;inset:0;z-index:100;display:none;overflow:auto;background:linear-gradient(160deg,#071219,#03090d 72%);padding:0 0 50px}.cathy-overlay.open{display:block}
+.cathy-nav{position:sticky;top:0;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px max(22px,calc((100vw - 1160px)/2));background:#030a0eea;border-bottom:1px solid #ffffff18;backdrop-filter:blur(20px)}
+.cathy-brand{display:flex;align-items:center;gap:11px;font-weight:850}.cathy-brand img{width:36px;height:36px;object-fit:contain;border-radius:50%;background:#fff}
+.back-btn{border:1px solid #ffffff35;border-radius:11px;background:#ffffff0b;color:#e8f3f7;padding:10px 14px;font:inherit;font-size:.82rem;font-weight:750;cursor:pointer}.cathy-content{width:min(1160px,calc(100% - 36px));margin:30px auto 0}
+.cathy-title{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:20px}.cathy-title h1{font-size:clamp(2.1rem,4vw,3.4rem);margin:8px 0}.cathy-title p{max-width:680px;margin:0;color:#aebfc7}.online-pill{white-space:nowrap;border:1px solid #39ff6b55;background:#39ff6b12;color:#9affb3;border-radius:50px;padding:8px 12px;font-size:.75rem;font-weight:800}
+.status-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:22px 0 26px}.status-card{padding:17px 18px;border:1px solid #ffffff1c;border-radius:16px;background:linear-gradient(140deg,#ffffff12,#ffffff06)}.status-card small{display:block;color:#8ea5af;font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;font-weight:800}.status-card strong{display:block;color:#eaf5f8;margin:7px 0 3px;font-size:1rem}.status-card span{color:#9fb1ba;font-size:.78rem;line-height:1.45}
+.workspace-panel{padding:clamp(20px,3vw,30px);margin:18px 0;border:1px solid #ffffff20;border-radius:20px;background:linear-gradient(145deg,#ffffff13,#ffffff07);box-shadow:0 18px 50px #0003}
+.panel-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:20px}.panel-heading h2{font-size:1.45rem;margin:0 0 5px;letter-spacing:-.03em}.panel-heading p{margin:0;color:#9fb1ba;font-size:.85rem}
+.source-tag{display:inline-flex;align-items:center;gap:7px;border:1px solid #00d1ff55;background:#00d1ff10;color:#b9efff;border-radius:50px;padding:7px 11px;font-size:.72rem;font-weight:800;white-space:nowrap}
+.criteria-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.field label{display:block;margin:0 0 7px;color:#c9d7dc;font-size:.8rem;font-weight:750}.field input,.field textarea,.field select{width:100%;border:1px solid #ffffff2b;border-radius:11px;background:#030b10;color:#f4f8fa;padding:12px 13px;font:inherit;font-size:.9rem;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:#00d1ff;box-shadow:0 0 0 3px #00d1ff17}.field textarea{min-height:90px;resize:vertical}.field small{display:block;color:#80959f;font-size:.72rem;margin-top:6px}
+.field.full{grid-column:1/-1}.form-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px}.form-actions .btn{min-width:190px}.inline-status{font-size:.78rem;color:#a6b8c0}.inline-status.error{color:#ffb28f}.inline-status.success{color:#9affb3}
+.lead-toolbar{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:14px}.lead-toolbar h2{margin:0;font-size:1.35rem}.lead-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.subtle-btn{border:1px solid #ffffff35;border-radius:10px;background:#ffffff0a;color:#dce9ee;padding:9px 12px;font:inherit;font-size:.75rem;font-weight:750;cursor:pointer}.subtle-btn:disabled{opacity:.45;cursor:not-allowed}
+.lead-list{display:grid;gap:10px}.lead-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:13px;align-items:start;padding:15px;border:1px solid #ffffff19;border-radius:14px;background:#02090d70}.lead-row input{margin-top:5px;accent-color:#00d1ff;width:17px;height:17px}.lead-row h3{font-size:.95rem;margin:0 0 4px}.lead-row p{margin:3px 0;color:#a6b8c0;font-size:.78rem;line-height:1.45}.lead-row a{color:#8ee9ff}.lead-meta{display:flex;gap:7px;flex-wrap:wrap;margin-top:7px}.lead-chip{padding:4px 7px;border-radius:50px;background:#ffffff10;color:#aabcc4;font-size:.65rem}.lead-count{color:#8da2ab;font-size:.75rem}
+.empty-leads{padding:30px 18px;text-align:center;border:1px dashed #ffffff2b;border-radius:14px;color:#8da2ab;font-size:.84rem}
+.sync-box{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-top:18px;padding:16px;border:1px solid #39ff6b35;border-radius:14px;background:#39ff6b08}.sync-box .field{flex:1;min-width:230px}.sync-box .field label{font-size:.74rem}.sync-box .field input{min-height:42px}.sync-help{flex-basis:100%;margin:0;color:#8da29a;font-size:.72rem;line-height:1.5}
+@media(max-width:850px){.employee-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.status-grid{grid-template-columns:1fr}.dash-heading{align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.dash-page{padding-top:32px}.employee-grid{gap:10px}.employee-card{min-height:190px;padding:15px}.employee-card h2{font-size:1.3rem}.employee-avatar{width:44px;height:44px}.criteria-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.cathy-title{flex-direction:column}.lead-toolbar{align-items:flex-start;flex-direction:column}.lead-row{grid-template-columns:auto minmax(0,1fr)}.lead-row .lead-chip:last-child{grid-column:2}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html" aria-label="Nicom-AI home"><img src="/nicom-logo.svg" alt=""><span>nicom<em>-ai</em></span></a>
+<nav id="nav" aria-label="Main navigation"><a href="/index.html">Home</a><a href="/products-services.html">Solutions</a><a href="/demonstrations.html">Demos</a><a href="/dashboard.html" aria-current="page">Dashboard</a><a href="/contact.html">Contact</a></nav>
+<button class="mobile" aria-label="Toggle menu" aria-expanded="false">☰</button>
+</div></header>
+
+<main class="wrap dash-page">
+<div class="dash-heading"><div><span class="dash-label">Nicom-AI · Command centre</span><h1>Meet your <span class="grad">AI employees.</span></h1><p>Select an employee to open their dedicated workspace. We are activating one employee at a time, starting with Cathy in Sales.</p></div></div>
+<section class="employee-grid" aria-label="AI employee workspaces">
+<button class="employee-card" type="button" disabled><span class="employee-top"><span class="employee-avatar">J</span><span class="employee-state">Not activated</span></span><h2>John</h2><span class="employee-role">CEO · Operations & coordination</span><span class="employee-foot"><span class="soon">Workspace planned</span><span class="soon">—</span></span></button>
+<button class="employee-card" type="button" disabled><span class="employee-top"><span class="employee-avatar">J</span><span class="employee-state">Not activated</span></span><h2>Jenny</h2><span class="employee-role">CFO · Finance & administration</span><span class="employee-foot"><span class="soon">Workspace planned</span><span class="soon">—</span></span></button>
+<button class="employee-card active" id="openCathy" type="button"><span class="employee-top"><span class="employee-avatar">C</span><span class="employee-state ready">● Active build</span></span><h2>Cathy</h2><span class="employee-role">CMO · Sales & lead generation</span><span class="employee-foot"><span>Open workspace</span><span>↗</span></span></button>
+<button class="employee-card" type="button" disabled><span class="employee-top"><span class="employee-avatar">S</span><span class="employee-state">Not activated</span></span><h2>Saun</h2><span class="employee-role">CTO · Technical support</span><span class="employee-foot"><span class="soon">Workspace planned</span><span class="soon">—</span></span></button>
+</section>
+<p class="dash-note">Stage 1 is deliberately limited to the employee dashboard and Cathy's sales workspace. The other employee cards are placeholders until their individual stages begin.</p>
+</main>
+
+<section class="cathy-overlay" id="cathyWorkspace" aria-hidden="true" aria-label="Cathy sales workspace">
+<div class="cathy-nav"><div class="cathy-brand"><img src="/nicom-logo.svg" alt=""><span>CATHY <span style="color:#00d1ff">/ SALES</span></span></div><button class="back-btn" id="closeCathy" type="button">← Back to employees</button></div>
+<div class="cathy-content">
+<div class="cathy-title"><div><span class="dash-label">AI employee workspace · 01</span><h1>Cathy <span class="grad">Sales.</span></h1><p>Give Cathy a clear target, let her discover matching businesses and review the results before sending selected companies and contacts into Apollo CRM.</p></div><span class="online-pill">● Workspace ready</span></div>
+
+<div class="status-grid" aria-live="polite">
+<div class="status-card"><small>Last activity</small><strong id="lastActivity">No search run yet</strong><span id="lastActivityNote">Cathy is waiting for your instructions.</span></div>
+<div class="status-card"><small>Lead discovery</small><strong id="leadStatus">Ready to search</strong><span id="leadStatusNote">Google Maps business discovery is available when configured.</span></div>
+<div class="status-card"><small>Apollo CRM</small><strong id="apolloStatus">Awaiting upload</strong><span id="apolloStatusNote">Select reviewed leads to send company and contact records to Apollo.</span></div>
+</div>
+
+<section class="workspace-panel">
+<div class="panel-heading"><div><h2>01 · Give Cathy her instructions</h2><p>Describe the businesses and decision-makers you want her to find.</p></div><span class="source-tag">◎ Google Maps</span></div>
+<form id="cathySearchForm">
+<div class="criteria-grid">
+<div class="field"><label for="industry">Company industry *</label><input id="industry" name="industry" required maxlength="100" placeholder="e.g. Hotels, restaurants, construction"></div>
+<div class="field"><label for="jobTitles">Target employee position *</label><input id="jobTitles" name="jobTitles" required maxlength="180" placeholder="e.g. Owner, Managing Director, General Manager"><small>Separate multiple positions with commas.</small></div>
+<div class="field"><label for="area">Area / location *</label><input id="area" name="area" required maxlength="100" placeholder="e.g. Cape Town, Western Cape"></div>
+<div class="field"><label for="companySize">Company size</label><select id="companySize" name="companySize"><option value="any">Any size</option><option value="1-10">1–10 employees</option><option value="11-50">11–50 employees</option><option value="51-200">51–200 employees</option><option value="201-500">201–500 employees</option><option value="501+">501+ employees</option></select><small>Used as a qualification preference; Google Maps does not reliably provide employee counts.</small></div>
+<div class="field"><label for="leadLimit">Maximum businesses to find</label><select id="leadLimit" name="leadLimit"><option value="5">5 businesses</option><option value="10" selected>10 businesses</option><option value="20">20 businesses</option></select></div>
+<div class="field"><label for="extraCriteria">Additional instructions (optional)</label><input id="extraCriteria" name="extraCriteria" maxlength="180" placeholder="e.g. Must have a website, growing businesses"></div>
+</div>
+<div class="form-actions"><button class="btn primary" id="searchBtn" type="submit">Ask Cathy to find leads ↗</button><span class="inline-status" id="searchMessage" role="status">Nothing is saved to Apollo until you review and select leads.</span></div>
+</form>
+</section>
+
+<section class="workspace-panel">
+<div class="lead-toolbar"><div><span class="dash-label">02 · Discovery results</span><h2>Leads found by Cathy</h2></div><div class="lead-actions"><span class="lead-count" id="leadCount">0 leads</span><button class="subtle-btn" id="selectAll" type="button" disabled>Select all</button></div></div>
+<div class="lead-list" id="leadResults"><div class="empty-leads">Your search results will appear here. Start by giving Cathy her instructions above.</div></div>
+<div class="sync-box">
+<div class="field"><label for="dashboardKey">Dashboard sync key</label><input id="dashboardKey" type="password" autocomplete="off" placeholder="Enter your secure dashboard key"></div>
+<button class="btn primary" id="uploadBtn" type="button" disabled>Upload selected to Apollo ↗</button>
+<p class="sync-help">Cathy sends selected companies to Apollo as Accounts and available decision-makers as Contacts. Records are labelled “Nicom-AI Cathy”. The secure key is held only in this browser session and is never sent to the public website.</p>
+</div>
+<p class="inline-status" id="uploadMessage" role="status" style="margin-top:12px"></p>
+</section>
+</div>
+</section>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const workspace = $("cathyWorkspace");
+  let leads = [];
+  let lastSearchAt = null;
+  let importedSummary = null;
+
+  function openWorkspace() {
+    workspace.classList.add("open");
+    workspace.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+    $("industry").focus({preventScroll:true});
+  }
+  function closeWorkspace() {
+    workspace.classList.remove("open");
+    workspace.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+  $("openCathy").addEventListener("click", openWorkspace);
+  $("closeCathy").addEventListener("click", closeWorkspace);
+  document.addEventListener("keydown", event => { if (event.key === "Escape" && workspace.classList.contains("open")) closeWorkspace(); });
+
+  function setStatus(id, noteId, title, note) {
+    $(id).textContent = title;
+    $(noteId).textContent = note;
+  }
+  function escapeHtml(value) {
+    return String(value ?? "").replace(/[&<>"']/g, char => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[char]));
+  }
+  function selectedIndexes() {
+    return [...document.querySelectorAll(".lead-select:checked")].map(input => Number(input.value));
+  }
+  function updateUploadButton() {
+    const count = selectedIndexes().length;
+    $("uploadBtn").disabled = count === 0;
+    $("uploadBtn").textContent = count ? "Upload " + count + " selected to Apollo ↗" : "Upload selected to Apollo ↗";
+  }
+  function renderLeads() {
+    $("leadCount").textContent = leads.length + (leads.length === 1 ? " lead" : " leads");
+    $("selectAll").disabled = !leads.length;
+    if (!leads.length) {
+      $("leadResults").innerHTML = '<div class="empty-leads">No businesses returned. Try a broader industry or nearby area.</div>';
+      updateUploadButton();
+      return;
+    }
+    $("leadResults").innerHTML = leads.map((lead, index) => {
+      const people = Array.isArray(lead.decisionMakers) ? lead.decisionMakers : [];
+      const peopleHtml = people.length ? people.map(person =>
+        '<p><strong>' + escapeHtml(person.name || "Contact") + '</strong>' +
+        (person.title ? ' · ' + escapeHtml(person.title) : '') +
+        (person.email ? ' · <a href="mailto:' + escapeHtml(person.email) + '">' + escapeHtml(person.email) + '</a>' : '') +
+        (person.linkedinUrl ? ' · <a href="' + escapeHtml(person.linkedinUrl) + '" target="_blank" rel="noopener">LinkedIn</a>' : '') + '</p>'
+      ).join("") : '<p>No decision-maker details were returned for this business. You can still save the company account to Apollo.</p>';
+      return '<article class="lead-row">' +
+        '<input class="lead-select" type="checkbox" value="' + index + '" aria-label="Select ' + escapeHtml(lead.company) + '">' +
+        '<div><h3>' + escapeHtml(lead.company) + '</h3>' +
+        '<p>' + escapeHtml(lead.category || "Business") + (lead.address ? ' · ' + escapeHtml(lead.address) : '') + '</p>' +
+        (lead.website ? '<p><a href="' + escapeHtml(lead.website) + '" target="_blank" rel="noopener">' + escapeHtml(lead.website) + '</a></p>' : '') +
+        (lead.phone ? '<p>' + escapeHtml(lead.phone) + '</p>' : '') + peopleHtml +
+        '<div class="lead-meta"><span class="lead-chip">Google Maps</span><span class="lead-chip">' + (people.length ? people.length + ' decision-maker match(es)' : 'Company only') + '</span>' +
+        (lead.enrichment === "not_configured" ? '<span class="lead-chip">Apollo enrichment not configured</span>' : '') +
+        (lead.mapsUrl ? '<a class="lead-chip" href="' + escapeHtml(lead.mapsUrl) + '" target="_blank" rel="noopener">View map ↗</a>' : '') +
+        '</div></div><span class="lead-count">#' + (index + 1) + '</span></article>';
+    }).join("");
+    document.querySelectorAll(".lead-select").forEach(input => input.addEventListener("change", updateUploadButton));
+    updateUploadButton();
+  }
+
+  $("selectAll").addEventListener("click", () => {
+    const boxes = [...document.querySelectorAll(".lead-select")];
+    const shouldSelect = boxes.some(box => !box.checked);
+    boxes.forEach(box => { box.checked = shouldSelect; });
+    $("selectAll").textContent = shouldSelect ? "Clear selection" : "Select all";
+    updateUploadButton();
+  });
+
+  $("cathySearchForm").addEventListener("submit", async event => {
+    event.preventDefault();
+    const industry = $("industry").value.trim();
+    const area = $("area").value.trim();
+    const titleText = $("jobTitles").value.trim();
+    if (!industry || !area || !titleText) return;
+    const titles = titleText.split(",").map(item => item.trim()).filter(Boolean).slice(0, 8);
+    const searchButton = $("searchBtn");
+    searchButton.disabled = true;
+    searchButton.textContent = "Cathy is searching…";
+    $("searchMessage").className = "inline-status";
+    $("searchMessage").textContent = "Searching Google Maps and checking for available Apollo decision-maker matches.";
+    $("uploadMessage").textContent = "";
+    setStatus("leadStatus", "leadStatusNote", "Search in progress", "Cathy is looking for matching businesses.");
+    try {
+      const response = await fetch("/api/prospect-search", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          industry: industry + ($("extraCriteria").value.trim() ? " " + $("extraCriteria").value.trim() : ""),
+          area,
+          titles,
+          companySize: $("companySize").value,
+          limit: Number($("leadLimit").value)
+        })
+      });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || "Cathy could not complete the search.");
+      leads = (data.businesses || []).map(item => ({...item, selected:false}));
+      lastSearchAt = new Date();
+      importedSummary = null;
+      renderLeads();
+      $("lastActivity").textContent = lastSearchAt.toLocaleTimeString([], {hour:"2-digit", minute:"2-digit"});
+      $("lastActivityNote").textContent = "Most recent search for " + industry + " in " + area + ".";
+      setStatus("leadStatus", "leadStatusNote", leads.length + " businesses found", data.setup?.apollo ? "Apollo enrichment was available for matching decision-makers." : "Company discovery completed. Add APOLLO_API_KEY to enable decision-maker enrichment.");
+      setStatus("apolloStatus", "apolloStatusNote", "Awaiting your review", "Select the company accounts and available contacts you want to upload.");
+      $("searchMessage").className = "inline-status success";
+      $("searchMessage").textContent = "Search complete. Review the results below and select the leads Cathy should save.";
+    } catch (error) {
+      $("searchMessage").className = "inline-status error";
+      $("searchMessage").textContent = error.message || "Search failed.";
+      setStatus("leadStatus", "leadStatusNote", "Search needs attention", "Check the search settings and API configuration.");
+    } finally {
+      searchButton.disabled = false;
+      searchButton.textContent = "Ask Cathy to find leads ↗";
+    }
+  });
+
+  $("uploadBtn").addEventListener("click", async () => {
+    const indexes = selectedIndexes();
+    const key = $("dashboardKey").value.trim();
+    if (!indexes.length) return;
+    if (!key) {
+      $("uploadMessage").className = "inline-status error";
+      $("uploadMessage").textContent = "Enter the dashboard sync key before uploading.";
+      return;
+    }
+    const button = $("uploadBtn");
+    button.disabled = true;
+    button.textContent = "Sending to Apollo…";
+    $("uploadMessage").className = "inline-status";
+    $("uploadMessage").textContent = "Uploading selected company accounts and available contacts to Apollo.";
+    try {
+      const response = await fetch("/api/apollo-sync", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-dashboard-token": key },
+        body: JSON.stringify({ leads: indexes.map(index => leads[index]) })
+      });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || "Apollo upload failed.");
+      importedSummary = data;
+      setStatus("apolloStatus", "apolloStatusNote", "Upload completed", data.accounts.created + " new accounts · " + data.accounts.existing + " already existed · " + data.contacts.created + " new contacts.");
+      $("uploadMessage").className = "inline-status success";
+      $("uploadMessage").textContent = data.message + " Accounts created: " + data.accounts.created + ". Existing accounts: " + data.accounts.existing + ". Contacts created: " + data.contacts.created + ". Existing contacts: " + data.contacts.existing + ".";
+      $("dashboardKey").value = "";
+    } catch (error) {
+      $("uploadMessage").className = "inline-status error";
+      $("uploadMessage").textContent = error.message || "Apollo upload failed.";
+      setStatus("apolloStatus", "apolloStatusNote", "Upload needs attention", error.message || "Check the Apollo connection and try again.");
+    } finally {
+      button.disabled = false;
+      updateUploadButton();
+    }
+  });
+})();
+</script>
+</body>
+</html>
