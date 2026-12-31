@@ -338,7 +338,7 @@ h1 .grad,h2 .grad,h3 .grad,
 }
 
 
-/* Replace neon-blue subheadings with neon-orange across the site */
+/* Neon-purple subheadings across the site */
 .kicker,
 .tagline,
 .product-index,
@@ -348,7 +348,7 @@ h1 .grad,h2 .grad,h3 .grad,
 .nicom-intelligence-label,
 .price-table th,
 .product-range-kicker {
-  color:#ff6a00!important;
-  -webkit-text-fill-color:#ff6a00!important;
-  text-shadow:0 0 12px rgba(255,106,0,.32)!important;
+  color:#bf5fff!important;
+  -webkit-text-fill-color:#bf5fff!important;
+  text-shadow:0 0 12px rgba(191,95,255,.38)!important;
 }
