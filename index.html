@@ -28,6 +28,29 @@ body{min-height:100vh;overflow:hidden;background:radial-gradient(circle at cente
 .menuitems a{padding:13px;border:1px solid #ffffff24;border-radius:10px;color:white;text-decoration:none;text-align:center;background:#ffffff08}
 .menuitems a:hover{border-color:var(--purple);background:#bd72ff18}
 @media(max-width:760px){body{overflow:auto}.stage{height:auto;min-height:100vh;grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto;gap:12px;padding:20px 14px}.john{grid-column:1;grid-row:1;align-self:stretch}.jenny{grid-column:2;grid-row:1;align-self:stretch}.logo{grid-column:1/-1;grid-row:2;width:205px;height:205px;margin:12px auto 14px}.saun{grid-column:1;grid-row:3;justify-self:stretch}.cathy{grid-column:2;grid-row:3;align-self:stretch}.card{min-height:130px;padding:13px}.card h2{font-size:1.2rem}.card p{font-size:.74rem}.menuitems{grid-template-columns:1fr}}
+
+/* Claymorphism treatment for the employee hub */
+body{background:radial-gradient(ellipse at 50% 45%,#292331 0%,#1a1b20 48%,#111216 100%)}
+.stage{background:radial-gradient(ellipse at center,rgba(189,130,255,.075),transparent 58%)}
+.card{
+ border:1px solid rgba(255,255,255,.11);
+ border-radius:25px;
+ background:linear-gradient(145deg,#30313a 0%,#24252d 55%,#1d1e25 100%);
+ box-shadow:12px 13px 26px rgba(0,0,0,.48),-7px -7px 19px rgba(255,255,255,.045),inset 1px 1px 1px rgba(255,255,255,.15),inset -1px -1px 1px rgba(0,0,0,.35);
+}
+.card:hover{transform:translateY(-5px);border-color:#bd82ffb0;box-shadow:15px 18px 32px rgba(0,0,0,.52),-6px -6px 17px rgba(255,255,255,.05),inset 1px 1px 1px rgba(255,255,255,.18),0 0 25px #bd82ff24}
+.card h2{color:#f3d18a}
+.card small{color:#c69aff}
+.card strong{color:#e1c5ff}
+.logo{border:1px solid #d2a8ff;border-radius:50%;background:linear-gradient(145deg,#30313a,#1c1d23);box-shadow:12px 13px 27px #0009,-7px -7px 18px #ffffff0c,inset 2px 2px 4px #ffffff24,inset -2px -2px 5px #0008,0 0 32px #bd82ff2b}
+.logo:hover{box-shadow:14px 16px 32px #000a,-7px -7px 18px #ffffff10,inset 2px 2px 4px #ffffff28,0 0 44px #bd82ff50}
+.dialog{border:1px solid #bd82ff80;border-radius:26px;background:linear-gradient(145deg,#30313a,#1c1d23);box-shadow:14px 16px 34px #000a,-7px -7px 18px #ffffff0a,inset 1px 1px 1px #ffffff1c}
+.dialog h2{color:#f3d18a}
+.menuitems a{border:1px solid #ffffff22;border-radius:15px;background:linear-gradient(145deg,#30313a,#1d1e25);box-shadow:5px 6px 13px #0006,-3px -3px 8px #ffffff08,inset 1px 1px 1px #ffffff14}
+.menuitems a:hover{border-color:#bd82ff;background:linear-gradient(145deg,#38303f,#22202b)}
+.overlay{background:#09090de8;backdrop-filter:blur(18px)}
+@media(max-width:760px){.card{border-radius:20px}.logo{width:205px;height:205px}}
+
 </style>
 </head>
 <body>
