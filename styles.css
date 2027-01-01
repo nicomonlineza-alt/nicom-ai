@@ -352,3 +352,53 @@ h1 .grad,h2 .grad,h3 .grad,
   -webkit-text-fill-color:#bf5fff!important;
   text-shadow:0 0 12px rgba(191,95,255,.38)!important;
 }
+
+
+/* 2027 Claymorphism design system — soft sculpted surfaces */
+:root{
+  --clay-base:#1a1b20;
+  --clay-light:#292a32;
+  --clay-shadow:#090a0e;
+  --clay-purple:#bd82ff;
+  --clay-gold:#f3d18a;
+}
+body{background-color:#17181d}
+.glass,.card,.team-slider,.price-card,.solution-row,.industry-row,
+.nicom-intelligence-box,.dialog{
+  border:1px solid rgba(255,255,255,.095);
+  border-radius:28px;
+  background:linear-gradient(145deg,rgba(48,49,58,.94),rgba(25,26,32,.98));
+  box-shadow:
+    12px 12px 28px rgba(0,0,0,.42),
+    -8px -8px 22px rgba(255,255,255,.035),
+    inset 1px 1px 1px rgba(255,255,255,.13),
+    inset -1px -1px 1px rgba(0,0,0,.3);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+}
+.card{border-radius:24px}
+.card:hover,.glass:hover,.price-card:hover{
+  transform:translateY(-5px);
+  border-color:rgba(189,130,255,.48);
+  box-shadow:14px 18px 34px rgba(0,0,0,.48),-6px -6px 18px rgba(255,255,255,.045),inset 1px 1px 1px rgba(255,255,255,.17),0 0 24px rgba(189,130,255,.11);
+}
+.btn,.nicom-intelligence-link{
+  border-radius:16px;
+  box-shadow:6px 7px 15px rgba(0,0,0,.3),-3px -3px 10px rgba(255,255,255,.045),inset 1px 1px 1px rgba(255,255,255,.25);
+}
+.btn.primary{background:linear-gradient(145deg,#f4dcaa,#d9b66e);color:#211a0d;border:1px solid rgba(255,235,190,.65)}
+.btn.ghost{background:linear-gradient(145deg,#30313a,#1e1f25);border-color:rgba(255,255,255,.12)}
+.ico,.badge,.eyebrow,.float-chip{
+  border-radius:17px;
+  background:linear-gradient(145deg,#30313a,#1c1d23);
+  border:1px solid rgba(189,130,255,.2);
+  box-shadow:5px 6px 13px rgba(0,0,0,.3),-3px -3px 9px rgba(255,255,255,.04),inset 1px 1px 1px rgba(255,255,255,.12);
+}
+h1 .grad,h2 .grad{background:linear-gradient(110deg,#f4d99f,#c69aff 85%);background-clip:text;-webkit-background-clip:text;color:transparent}
+.kicker,.tagline,.product-index,.plan-label,.role,.industry-product,.nicom-intelligence-label,.price-table th,.product-range-kicker{color:#c69aff!important;-webkit-text-fill-color:#c69aff!important;text-shadow:0 0 14px rgba(198,154,255,.22)!important}
+.banner.glass{background:linear-gradient(145deg,#f3dfb6,#d8bd88);color:#282014;border:1px solid rgba(255,245,218,.8);box-shadow:10px 12px 28px rgba(0,0,0,.38),-5px -5px 14px rgba(255,255,255,.08),inset 1px 1px 1px rgba(255,255,255,.65)}
+.banner.glass h3{color:#282014!important;-webkit-text-fill-color:#282014!important}.banner.glass p{color:#51432d}
+.products-services-card,.contact-hero-card,.support-hero-card,.tools-grid>.card{background:linear-gradient(145deg,#30313a,#1d1e25);border-color:rgba(189,130,255,.2)}
+.field input,.field select,.field textarea{background:linear-gradient(145deg,#17181e,#22232b);border:1px solid rgba(255,255,255,.12);border-radius:15px;box-shadow:inset 5px 5px 10px rgba(0,0,0,.32),inset -3px -3px 8px rgba(255,255,255,.035)}
+.nav{background:linear-gradient(110deg,rgba(36,37,45,.94),rgba(23,24,30,.94));border:1px solid rgba(255,255,255,.1);box-shadow:0 12px 28px rgba(0,0,0,.4),inset 1px 1px 1px rgba(255,255,255,.1)}
+@media(max-width:620px){.glass,.team-slider,.card{border-radius:21px}}
