@@ -8,8 +8,8 @@
 :root{color-scheme:dark;--bg:#151615;--gold:#ffd36a;--purple:#bd72ff;--text:#f5f4f0;--muted:#c2c4c0}
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif}
 body{min-height:100vh;overflow:hidden;background:radial-gradient(circle at center,#34283a55 0,transparent 43%),#151615}
-.stage{height:100vh;min-height:620px;width:100%;display:grid;grid-template-columns:minmax(240px,1fr) 300px minmax(240px,1fr);grid-template-rows:minmax(150px,1fr) 300px minmax(150px,1fr);align-items:center;justify-items:center;padding:22px;gap:12px}
-.logo{grid-column:2;grid-row:2;width:270px;height:270px;border:1px solid #bd72ffb0;border-radius:50%;padding:8px;background:#070707;box-shadow:0 0 0 8px #bd72ff17,0 0 55px #bd72ff45;z-index:2;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.stage{height:100vh;min-height:620px;width:100%;display:grid;grid-template-columns:repeat(2,minmax(240px,1fr));grid-template-rows:minmax(150px,1fr) 300px minmax(150px,1fr);align-items:center;justify-items:center;padding:22px;gap:12px}
+.logo{grid-column:1/-1;grid-row:2;width:270px;height:270px;border:1px solid #bd72ffb0;border-radius:50%;padding:8px;background:#070707;box-shadow:0 0 0 8px #bd72ff17,0 0 55px #bd72ff45;z-index:2;cursor:pointer;transition:transform .2s,box-shadow .2s}
 .logo:hover{transform:scale(1.04);box-shadow:0 0 0 10px #bd72ff24,0 0 70px #bd72ff65}
 .logo img{width:100%;height:100%;display:block;object-fit:cover;border-radius:50%}
 .card{width:min(100%,280px);min-height:136px;padding:18px 20px;border:1px solid #bd72ff80;border-radius:16px;background:linear-gradient(145deg,#29252e,#202321);box-shadow:0 12px 34px #0008,0 0 24px #bd72ff16;text-align:left;cursor:pointer;transition:.2s;z-index:1}
@@ -18,7 +18,7 @@ body{min-height:100vh;overflow:hidden;background:radial-gradient(circle at cente
 .card h2{font:800 1.55rem/1.15 Manrope,sans-serif;color:var(--gold);margin:6px 0 3px}
 .card strong{display:block;font-size:.8rem;color:#e2c5ff;margin-bottom:7px}
 .card p{margin:0;color:var(--muted);font-size:.8rem;line-height:1.4}
-.john{grid-column:2;grid-row:1;align-self:end}.jenny{grid-column:3;grid-row:2;justify-self:start}.cathy{grid-column:2;grid-row:3;align-self:start}.saun{grid-column:1;grid-row:2;justify-self:end}
+.john{grid-column:1;grid-row:1;align-self:end}.jenny{grid-column:2;grid-row:1;align-self:end}.saun{grid-column:1;grid-row:3;align-self:start}.cathy{grid-column:2;grid-row:3;align-self:start}
 .overlay{position:fixed;inset:0;display:none;align-items:center;justify-content:center;padding:20px;background:#070807ed;backdrop-filter:blur(15px);z-index:10}
 .overlay.open{display:flex}
 .dialog{width:min(500px,100%);padding:28px;border:1px solid #bd72ff99;border-radius:20px;background:#222326;box-shadow:0 0 55px #bd72ff35;position:relative}
@@ -27,7 +27,7 @@ body{min-height:100vh;overflow:hidden;background:radial-gradient(circle at cente
 .menuitems{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
 .menuitems a{padding:13px;border:1px solid #ffffff24;border-radius:10px;color:white;text-decoration:none;text-align:center;background:#ffffff08}
 .menuitems a:hover{border-color:var(--purple);background:#bd72ff18}
-@media(max-width:760px){body{overflow:auto}.stage{height:auto;min-height:100vh;grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto;gap:12px;padding:20px 14px}.logo{grid-column:1/-1;grid-row:1;width:205px;height:205px;margin:12px auto 14px}.john{grid-column:1;grid-row:2;align-self:stretch}.jenny{grid-column:2;grid-row:2;justify-self:stretch}.saun{grid-column:1;grid-row:3;justify-self:stretch}.cathy{grid-column:2;grid-row:3;align-self:stretch}.card{min-height:130px;padding:13px}.card h2{font-size:1.2rem}.card p{font-size:.74rem}.menuitems{grid-template-columns:1fr}}
+@media(max-width:760px){body{overflow:auto}.stage{height:auto;min-height:100vh;grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto;gap:12px;padding:20px 14px}.john{grid-column:1;grid-row:1;align-self:stretch}.jenny{grid-column:2;grid-row:1;align-self:stretch}.logo{grid-column:1/-1;grid-row:2;width:205px;height:205px;margin:12px auto 14px}.saun{grid-column:1;grid-row:3;justify-self:stretch}.cathy{grid-column:2;grid-row:3;align-self:stretch}.card{min-height:130px;padding:13px}.card h2{font-size:1.2rem}.card p{font-size:.74rem}.menuitems{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
