@@ -402,3 +402,46 @@ h1 .grad,h2 .grad{background:linear-gradient(110deg,#f4d99f,#c69aff 85%);backgro
 .field input,.field select,.field textarea{background:linear-gradient(145deg,#17181e,#22232b);border:1px solid rgba(255,255,255,.12);border-radius:15px;box-shadow:inset 5px 5px 10px rgba(0,0,0,.32),inset -3px -3px 8px rgba(255,255,255,.035)}
 .nav{background:linear-gradient(110deg,rgba(36,37,45,.94),rgba(23,24,30,.94));border:1px solid rgba(255,255,255,.1);box-shadow:0 12px 28px rgba(0,0,0,.4),inset 1px 1px 1px rgba(255,255,255,.1)}
 @media(max-width:620px){.glass,.team-slider,.card{border-radius:21px}}
+
+
+/* Neomorphism refresh — sculpted surfaces with a neon-purple atmosphere */
+:root{--neo-bg:#1d1b25;--neo-hi:#302c3b;--neo-low:#100f16;--neo-purple:#c65cff;--neo-lilac:#e0b4ff}
+html{background:#17141f}
+body{
+ background:
+  radial-gradient(ellipse at 50% 0%,rgba(190,65,255,.38) 0%,rgba(139,43,219,.20) 22%,transparent 54%),
+  radial-gradient(ellipse at 8% 45%,rgba(150,55,255,.18),transparent 38%),
+  radial-gradient(ellipse at 95% 78%,rgba(199,70,255,.17),transparent 36%),
+  linear-gradient(145deg,#211c2b 0%,#191722 48%,#121019 100%)!important;
+ background-attachment:fixed!important;
+}
+.glass,.card,.team-slider,.price-card,.solution-row,.industry-row,.nicom-intelligence-box,.dialog,
+.products-services-card,.contact-hero-card,.support-hero-card,.tools-grid>.card{
+ border:1px solid rgba(222,190,255,.09)!important;
+ border-radius:26px!important;
+ background:linear-gradient(145deg,#302b3b 0%,#252130 52%,#211d2b 100%)!important;
+ box-shadow:10px 10px 22px rgba(4,3,9,.62),-8px -8px 20px rgba(255,255,255,.055),inset 1px 1px 2px rgba(255,255,255,.12),inset -1px -1px 2px rgba(0,0,0,.35)!important;
+ backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+.card:hover,.glass:hover,.price-card:hover{
+ transform:translateY(-3px);
+ box-shadow:12px 13px 26px rgba(4,3,9,.68),-7px -7px 17px rgba(255,255,255,.06),inset 1px 1px 2px rgba(255,255,255,.13),0 0 25px rgba(198,92,255,.19)!important;
+ border-color:rgba(198,92,255,.38)!important;
+}
+.btn,.nicom-intelligence-link,.menuitems a,.ico,.badge,.eyebrow,.float-chip{
+ border:1px solid rgba(224,180,255,.13)!important;border-radius:16px!important;
+ background:linear-gradient(145deg,#302b3b,#211d2b)!important;
+ color:#eadcf7;
+ box-shadow:6px 6px 13px rgba(4,3,9,.58),-5px -5px 12px rgba(255,255,255,.055),inset 1px 1px 1px rgba(255,255,255,.11)!important;
+}
+.btn.primary{background:linear-gradient(145deg,#e4baff,#b75bfa)!important;color:#21132d!important;border-color:#e9c9ff!important}
+.btn:hover,.nicom-intelligence-link:hover,.menuitems a:hover{box-shadow:4px 4px 9px rgba(4,3,9,.58),-3px -3px 8px rgba(255,255,255,.05),inset 2px 2px 5px rgba(0,0,0,.22),0 0 18px rgba(198,92,255,.2)!important}
+.field input,.field select,.field textarea{
+ background:linear-gradient(145deg,#1a1722,#272231)!important;border:1px solid rgba(222,190,255,.12)!important;border-radius:14px!important;
+ box-shadow:inset 5px 5px 10px rgba(5,4,10,.56),inset -4px -4px 9px rgba(255,255,255,.045)!important;
+}
+.nav{background:linear-gradient(145deg,#302b3b,#211d2b)!important;border:1px solid rgba(222,190,255,.12)!important;box-shadow:8px 8px 18px #08070d99,-6px -6px 16px #ffffff0b,inset 1px 1px 1px #ffffff18!important}
+h1 .grad,h2 .grad{background:linear-gradient(110deg,#f1d8ff,#c65cff 85%);background-clip:text;-webkit-background-clip:text;color:transparent}
+.kicker,.tagline,.product-index,.plan-label,.role,.industry-product,.nicom-intelligence-label,.price-table th,.product-range-kicker{color:#d28aff!important;-webkit-text-fill-color:#d28aff!important;text-shadow:0 0 14px rgba(198,92,255,.38)!important}
+.banner.glass{background:linear-gradient(145deg,#382b47,#292136)!important;color:#f4e9ff!important;border-color:#c65cff55!important;box-shadow:8px 8px 18px #08070d99,-6px -6px 14px #ffffff0b,inset 1px 1px 1px #ffffff20,0 0 24px #c65cff20!important}
+.banner.glass h3,.banner.glass p{color:#f4e9ff!important;-webkit-text-fill-color:#f4e9ff!important}
